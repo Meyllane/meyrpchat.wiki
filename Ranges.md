@@ -12,7 +12,7 @@ range:
     color: "#842bb0"
     default: false
 ```
-- `prefix`: The non-alphanumeric prefix that will be used to indicate the range to be called. When using a Ranged Channel, the message needs to be prefixed by both the Channel's and the Range's symbol (the order is not important). For example, if their is a Ranged Channel defined with the symbol `**`, we would need to prefix the message with `**#` (or `#**`) to trigger the Ranged Channel and give it the range defined above.
+- `prefix`: The non-alphanumeric prefix that will be used to indicate the range to be called. When using a Ranged Channel, the message needs to be prefixed by both the Channel's and the Range's symbol (the order is not important). For example, if their is a Ranged Channel defined with the symbol `**`, we would need to prefix the message with `**#` (or `#**`) to trigger the Ranged Channel and give it the range defined above. **Each prefix has to be unique**.
 - `range`: Indicates the number of block the message will be able to travel. The "emission cube" created is centered around the player sending the message.
 - `descriptor`: The descriptor is a small text that will be displayed if you use the `<descriptor/>` Tag in the Channel's format.
 - `color`: The hexadecimal color that will be displayed if you use the `<rangecolor>` Tag in the Channel's format.
