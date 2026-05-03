@@ -17,7 +17,7 @@ channel:
 - `prefix`: The non-alphanumeric prefix that will trigger the channel. It can be left empty to have an equivalent of a "default" channel. **Each prefix has to be unique**. 
 - `type`: The type of the channel, as described below. The allowed types are: ranged, targeted, world, server.
 - `format`: A string that will be processed by the AdventureAPI TagBuilder. The Tags will be processed/replaced by the relevant element. AdventureAPI Tags should all work without problem. The plugin also provides the user with a variety of custom Tags to control the format of the messages. More information below.
-- `options`: A set of optional options that can be passed to a specific Channel. More on that below.   
+- `options`: A set of options that can be passed to a specific Channel. If a Channel does not need any options, the field can be entirely omitted. More on that below.   
 
 For example, the Channel showed above is a Ranged Channel with no prefix, meaning that it just asks for a Range prefix. When used, if the player as the specified permission, the message will be broadcasted with the following appearance:
 
@@ -42,3 +42,12 @@ Currently, there is 4 different types of channels:
 - `<rangecolor>`: If the Channel is a Ranged Channel, the tag will color the message using the `color` parameter of the range. To control the coloring correctly, be sure to open and close the Tag as such: <rangecolor> ... </rangecolor>. In the example above, this is how we manage to color the `<message/>` according to the Range's color.
 - `<rangeprefix/>`: If the Channel is a Ranged Channel, allows to display the prefix of the Range. 
 - `<target/>`: If the Channel is a Targeted Channel, allows to replace the Tag by display name (or the nickname) for the target. It's basically a `<displayname/>` but for the target of a Targeted Channel.
+
+## Channel Options
+
+A Channel can take options to further tune its behavior. The allowed options are: 
+
+- `sendPermission`: If you need the Channel to first check if the player has the permission to use the Channel. The specified permission will be read by the plugin and registered at load time. 
+- `receivePermission`: If you need the Channel to first check if the player has the permission to see the Channel. The specified permission will be read by the plugin and registered at load time.
+- `castOnReceive`: Useful for Targeted Channels. Indicated if the message has to broadcasted around the player when received, if you want to create a sort of talkie-walkie Channel.
+- `castOnReceiveRange`: Goes with the previous option. Indicates the range of the broadcasted message.     
