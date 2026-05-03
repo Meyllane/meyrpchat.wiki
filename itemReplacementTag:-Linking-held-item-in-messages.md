@@ -20,7 +20,7 @@ Let's assume that prefixing the message with `*` allows for the use of a Channel
 ```yaml
   - prefix: "*"
     type: "ranged"
-    format: "►<displayname> <italic><rangecolor><message></rangecolor></italic>"
+    format: "►<displayname/> <italic><rangecolor><message></rangecolor></italic>"
 ```
 
 If one has a renamed/relored item such as: 
