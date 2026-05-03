@@ -18,10 +18,25 @@ range:
 - `color`: The hexadecimal color that will be displayed if you use the `<rangecolor>` Tag in the Channel's format.
 - `default`: A boolean that indicates if this range is the default range to be used if a Ranged Channel is invoked without a specific Range. Having more than one default Range will trigger an error in the plugin and make it only consider the first default Range.
 
-## Examples
+# Examples
 
 Below a couple of Ranges to serve as an example: 
 
 ```yaml
-
+range:
+  - prefix: "###"
+    range: 3
+    descriptor: "whispers"
+    color: "#842bb0"
+    default: false
+  - prefix: "-"
+    range: 10
+    descriptor: "says quietly"
+    color: "#2b6bb0"
+    default: false
+  - prefix: "" #This can be left empty
+    range: 15
+    descriptor: "says"
+    color: "#83bb7c"
+    default: true
 ```
